@@ -1,5 +1,7 @@
 # Génération et recherche de codes NAF/ROME
 
+Un pipeline de notebooks Python explore les référentiels d'activités NAF et de métiers ROME, puis propose des rapprochements par similarité sémantique. Il vise l'exploration et le prototypage : les correspondances produites ne constituent pas une table officielle et doivent être vérifiées.
+
 Ce projet génère deux ressources principales :
 - un CSV enrichi des codes NAF avec des descriptions longues provenant de l’INSEE ;
 - un CSV fusionnant NAF + ROME avec une tentative d’association d’un code NAF pour chaque métier ROME (approche heuristique, résultats non garantis).
